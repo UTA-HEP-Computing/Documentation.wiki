@@ -100,6 +100,8 @@ To force a DKMS rebuild of the kernel modules for the version of the kernel curr
     root@supercomputer:~# /usr/lib/dkms/dkms_autoinstaller start $(uname -r)
 
 ##X. Node setup instructions
+
+####Installation sequence
 1. Install Ubuntu Server 16 LTS
 
  i. partition %s...
@@ -113,15 +115,47 @@ To force a DKMS rebuild of the kernel modules for the version of the kernel curr
  i. add PPA, blacklist nouveau
 
  ii. Check nvidia-smi to make sure GPUs are popping up correctly
+
 4. Install CUDA-8
+
  i. Cuda located in /resource directories on other machines, scp folder (until dedicated nfs mount is up)
+
 5. Copy CUDNN files
+
  i. insert guide here
+
 6. Setup Autofs
+
  i. refer to guides above (basically copy config from working machine)
+
 7. Setup LDAP client
+
  i. also refer to above section
-8. Setup the following packages:
+
+8. Setup the following packages (not ordered):
+
  i. root
+
  ii. virtualenv
- iii. 
+
+ iii. Torque 
+ 
+ iv. htop, i7z, iperf
+
+ v. 
+
+####Things to test
+DLKit
+
+iperf speed test on network
+
+Make sure NFS mounts are working / persistent over reboot (Autofs should take care of this)
+
+Test LDAP w/ setting up test account and logging in.
+
+Make sure GPUs are popping up on nvidia-smi
+
+Run tensorflow GPU test.
+
+
+

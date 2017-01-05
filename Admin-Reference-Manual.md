@@ -101,11 +101,17 @@ To force a DKMS rebuild of the kernel modules for the version of the kernel curr
 
 ##X. Node setup instructions
 1. Install Ubuntu Server 16 LTS
+
  i. partition %s...
+
  ii. Select ssh server under install packages
+
 2. Update/Upgrade packages
+
 3. Install Nvidia driver
+
  i. add PPA, blacklist nouveau
+
  ii. Check nvidia-smi to make sure GPUs are popping up correctly
 4. Install CUDA-8
  i. Cuda located in /resource directories on other machines, scp folder (until dedicated nfs mount is up)

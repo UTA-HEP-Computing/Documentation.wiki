@@ -68,6 +68,10 @@ Users are primarily managed via LDAP and therefore may be managed by something l
 - https://www.digitalocean.com/community/tutorials/how-to-authenticate-client-computers-using-ldap-on-an-ubuntu-12-04-vps
 - https://help.ubuntu.com/community/LDAPClientAuthentication
 
+On all clients (so users can change passwords):
+sudo nano /etc/pam.d/common-password
+remove the tag "use_authtok"
+
 ##3. NFS / Autofs
 ####Introduction
 The data stores and user home directories are shared throughout the cluster via NFS. Proper configuration of the /etc/exports file is imperative! Autofs is the client daemon of choice to mount exported NFS volume.

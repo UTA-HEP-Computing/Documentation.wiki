@@ -5,6 +5,8 @@
 4. DNS
 5. Package Manager Configuration (apt-get)
 
+X. Node setup instructions
+
 ##1. ZFS
 ####Introduction 
 
@@ -96,3 +98,24 @@ To install the header files for the version of the kernel current running.
 To force a DKMS rebuild of the kernel modules for the version of the kernel current running.
 
     root@supercomputer:~# /usr/lib/dkms/dkms_autoinstaller start $(uname -r)
+
+##X. Node setup instructions
+1. Install Ubuntu Server 16 LTS
+ i. partition %s...
+ ii. Select ssh server under install packages
+2. Update/Upgrade packages
+3. Install Nvidia driver
+ i. add PPA, blacklist nouveau
+ ii. Check nvidia-smi to make sure GPUs are popping up correctly
+4. Install CUDA-8
+ i. Cuda located in /resource directories on other machines, scp folder (until dedicated nfs mount is up)
+5. Copy CUDNN files
+ i. insert guide here
+6. Setup Autofs
+ i. refer to guides above (basically copy config from working machine)
+7. Setup LDAP client
+ i. also refer to above section
+8. Setup the following packages:
+ i. root
+ ii. virtualenv
+ iii. 

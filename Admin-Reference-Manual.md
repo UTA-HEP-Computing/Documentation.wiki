@@ -4,7 +4,6 @@
 3. NFS
 4. DNS
 5. Package Manager Configuration (apt-get)
-
 X. Node setup instructions
 
 ##1. ZFS

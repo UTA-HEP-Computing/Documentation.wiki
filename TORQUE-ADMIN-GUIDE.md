@@ -1,7 +1,3 @@
-####Author: W. Grayson Hilliard
-####Last Update: 01-26-2017
-
-
 ##Install Procedure
 1. Download source
 	http://www.adaptivecomputing.com/support/download-center/torque-download/

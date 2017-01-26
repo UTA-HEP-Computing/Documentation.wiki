@@ -69,6 +69,9 @@
 
 11. Test!
     ```bash
+    # submission must be done from a directory that the executing user has write access to
+    cd /home/wghilliard
+    
     # test one
     sudo -u wghilliard qsub -q cpu_queue /home/wghilliard/torque_stress_test.sh 
     # test array submission, torque 6.1.0 only allows 300 jobs per submission
@@ -111,6 +114,12 @@
     
     qmgr -c "print server" > torque.config
     cat torque.config | qmgr
+
+##FAQ
+**Q:** Jobs are running but not exiting correctly.
+
+**A:** Ensure that jobs are being submitted from a directory that the executing user has write access to.
+
 
 ##DOCS:
 http://www.adaptivecomputing.com/support/documentation-index/torque-resource-manager-documentation/

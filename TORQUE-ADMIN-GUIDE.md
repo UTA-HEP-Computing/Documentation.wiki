@@ -70,7 +70,8 @@
 11. Test!
     ```bash
     # submission must be done from a directory that the executing user has write access to
-    cd /home/wghilliard
+    # generally, it's a good idea to have a directory dedicated to storing all the job output files
+    cd /home/wghilliard/pbs_jobs
     
     # test one
     sudo -u wghilliard qsub -q cpu_queue /home/wghilliard/torque_stress_test.sh 

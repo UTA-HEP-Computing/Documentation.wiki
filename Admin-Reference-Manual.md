@@ -5,6 +5,7 @@
 4. DNS
 5. Package Manager Configuration (apt-get)
 6. Node setup instructions
+7. Common Errors
 
 ##1. ZFS
 ####Introduction 
@@ -163,4 +164,10 @@ Make sure GPUs are popping up on nvidia-smi
 Run tensorflow GPU test.
 
 
+##Common Errors:
+1. Slow login times
+
+    Error Message `Failed to activate service 'org.freedesktop.login1': timed out`
+
+    Fix `systemctl restart systemd-logind`
 

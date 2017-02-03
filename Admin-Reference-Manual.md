@@ -55,8 +55,10 @@ The data stores for both cold storage (**/data**) and user workspaces (**/scratc
 #### FAQ
 Can non-sudoers use the ZFS commands?
 **No**
+
 Can pools be shrunk?
 **No**
+
 Is it possible to add drives to an existing vdev?
 **No**
 

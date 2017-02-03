@@ -47,6 +47,13 @@ The data stores for both cold storage (**/data**) and user workspaces (**/scratc
    
     root@supercomputer:~# zfs list
 
+#### Depreciated drive setup:
+In some cases it is helpful to create a vdev with a 'fake' drive with the intent of swapping it out later.
+
+ [[instructions here]]
+
+
+
 #### Reference Documentation:
 - https://github.com/zfsonlinux/zfs/wiki/Ubuntu
 - http://open-zfs.org/wiki/System_Administration

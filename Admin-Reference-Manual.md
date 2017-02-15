@@ -46,6 +46,8 @@ The data stores for both cold storage (**/data**) and user workspaces (**/scratc
     errors: No known data errors
    
     root@supercomputer:~# zfs list
+    #shows live io for pools in 1 second intervals
+    sudo zpool iostat -v 1
 
 #### Depreciated drive setup:
 In some cases it is helpful to create a vdev with a 'fake' drive with the intent of swapping it out later.

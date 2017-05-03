@@ -1,4 +1,4 @@
-#Admin Reference Manual
+# Admin Reference Manual
 1. ZFS
 2. Managing Users
 3. NFS
@@ -7,12 +7,12 @@
 6. Node setup instructions
 7. Common Errors
 
-##1. ZFS
-####Introduction 
+## 1. ZFS
+#### Introduction 
 
 The data stores for both cold storage (**/data**) and user workspaces (**/scratch**) are managed by ZFS. Ubuntu 16.04+ natively supports ZFS and therefore no additional packages are needed. 
 
-####Standard Commands:
+#### Standard Commands:
     root@supercomputer:~# zpool status
      pool: scratch
      state: ONLINE
@@ -71,11 +71,11 @@ Can pools be shrunk?
 Is it possible to add drives to an existing vdev?
 **No**
 
-##2. Managing Users
+## 2. Managing Users
 ####Introduction
 Users are primarily managed via LDAP and therefore may be managed by something like the phpldapadmin web interface or Apache Directory Studio. 
 
-####Standard Commands:
+#### Standard Commands:
     TODO
 
 #### Reference Documentation:
@@ -89,24 +89,24 @@ sudo nano /etc/pam.d/common-password
 remove the tag "use_authtok"
 ]]]
 
-##3. NFS / Autofs
-####Introduction
+## 3. NFS / Autofs
+#### Introduction
 The data stores and user home directories are shared throughout the cluster via NFS. Proper configuration of the /etc/exports file is imperative! Autofs is the client daemon of choice to mount exported NFS volume.
 
-####Standard Commands:
+####  Standard Commands:
     TODO
 
 #### Reference Documentation:
 - https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04
 - https://help.ubuntu.com/community/Autofs
 
-##4. DNS
+## 4. DNS
 
-##5. Package Manager
-####Introduction
+## 5. Package Manager
+#### Introduction
 Things like unattended upgrades can cause headaches when attempting to debug seemingly random kernel errors. Often the cause of the error can be attributed to the automatic update of the kernel by unattended upgrades or other equivalent software. It is possible that the kernel headers for the current kernel are not installed, or a particular network driver (Mellanox) is not registered with DKMS and therefore the kernel module must be rebuilt for the current kernel version.
 
-####Standard Commands:
+#### Standard Commands:
 To check the version of the kernel current running.
 
     root@supercomputer:~# uname -a
@@ -122,7 +122,7 @@ To force a DKMS rebuild of the kernel modules for the version of the kernel curr
 
 ##X. Node setup instructions
 
-####Installation sequence
+#### Installation sequence
 1. Install Ubuntu Server 16 LTS
 
  i. partition %s...
@@ -165,7 +165,7 @@ To force a DKMS rebuild of the kernel modules for the version of the kernel curr
 
  v. 
 
-####Things to test
+#### Things to test
 DLKit
 
 iperf speed test on network
@@ -179,7 +179,7 @@ Make sure GPUs are popping up on nvidia-smi
 Run tensorflow GPU test.
 
 
-##Common Errors:
+## Common Errors:
 1. Slow login times
 
     Error Message `Failed to activate service 'org.freedesktop.login1': timed out`
